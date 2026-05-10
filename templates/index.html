@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>hello templete</title>
+</head>
+<body>
+<form action="/analyze" method="post">
+{% csrf_token %}
+    <textarea name="text" style="width: 1369px; height: 114px;"></textarea><br>
+    <input type="checkbox" name="removepunc" id="removepunc">
+    <label for="removepunc">Remove Punctuation</label><br>
+    <button type="submit">Analyzer</button>
+</form>
+</body>
+</html>
